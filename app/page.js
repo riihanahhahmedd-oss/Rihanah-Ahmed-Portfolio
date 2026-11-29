@@ -45,7 +45,7 @@ const featuredProjects = [
     display_order: 2,
   },
 ];
-const CV_FILE = "/Rihanah%20Ahmed%20CV.pdf";
+const CV_FILE = "Rihanah_Ahmed_CV.pdf";
 
 const skills = [
   "SQL",
