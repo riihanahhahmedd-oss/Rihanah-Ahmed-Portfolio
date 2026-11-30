@@ -11,5 +11,5 @@ A collection of data analytics and business intelligence projects by Rihanah Ahm
 
 ## Portfolio website
 
-[Open the live portfolio](https://data-analyst-portfolio-ecru-chi.vercel.app/)
+[Open the live portfolio](https://rihanah-ahmed-portfolio.vercel.app/)
 
