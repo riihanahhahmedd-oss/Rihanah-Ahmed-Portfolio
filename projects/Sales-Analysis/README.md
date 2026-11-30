@@ -1,13 +1,13 @@
-# Sales Analysis — Tableau Dashboard
+# Sales Analysis — Tableau & Interactive HTML Dashboard
 
-A Tableau workbook exploring order patterns, product categories, customer markets, wholesale vs. retail activity, and the supplied `Total Cost` measure.
+A sales analytics project using the supplied Excel dataset and the original Tableau workbook. The project includes the original Tableau file, a packaged Tableau workbook, raw and cleaned Excel data, and a companion HTML demo with three interactive dashboard views.
 
 ## Business questions
 
+- How do sales value and order activity change over time?
+- Which product categories and products contribute the most to sales?
 - How do wholesale and retail orders compare?
-- Which product categories contribute the most to the `Total Cost` measure?
-- Which customer countries account for the largest share of orders and `Total Cost`?
-- How does order activity vary across the available date range?
+- Which countries, cities, and customer segments contribute the most to sales?
 
 ## Data overview
 
@@ -36,9 +36,7 @@ The source workbook's `Total Cost` label is retained as provided. The dataset do
 - Applied the source rule: wholesale discount = 20% of unit price; retail discount = 0; `Total Cost` = quantity × price − discount.
 - Preserved the original field names and `Sheet1`/`Sheet2` sheet names to maintain compatibility with the supplied Tableau workbook.
 
-No rows were removed because the checks found no missing records or duplicate orders.
-
-See [Data Quality Audit](./Data_Quality_Audit.md) for the detailed checks.
+No rows were removed because the checks found no missing records or duplicate orders. See [Data Quality Audit](./Data_Quality_Audit.md) for the detailed checks.
 
 ## Selected findings
 
@@ -50,30 +48,42 @@ See [Data Quality Audit](./Data_Quality_Audit.md) for the detailed checks.
 
 ## Project files
 
-The packaged workbook and cleaned/raw Excel files have been prepared as a separate project handoff package. The GitHub copy currently contains the project documentation; the binary workbook and Excel assets still need to be added under `Tableau/` and `Dataset/`.
-
 ```text
 Sales-Analysis/
 ├── Dataset/
 │   ├── Sales_Raw.xlsx
 │   └── Sales_Cleaned.xlsx
 ├── Tableau/
-│   └── Sales_Analysis.twbx
+│   ├── Tableau_Project_Original.twb
+│   └── Sales_Analysis_Packaged.twbx
+├── Live-Demo/
+│   └── Sales_Analysis_Live_Demo.html
 ├── Data_Quality_Audit.md
 └── README.md
 ```
 
+## HTML Live Demo dashboards
+
+The companion HTML demo contains three dashboard views:
+
+1. **Executive Overview** — sales value, orders, units, average order value, monthly trend, category mix, and order channel mix.
+2. **Product Performance** — top products, quantity by category, and category scorecard.
+3. **Customer & Geography** — country and city performance, customer segment mix, and top customers.
+
+Country, product category, order type, customer type, and month filters update all three views together.
+
 ## Tools
 
-Tableau · Microsoft Excel · Data Cleaning · Exploratory Data Analysis · Business Storytelling
+Tableau · Microsoft Excel · HTML · JavaScript · Chart.js · Data Cleaning · Exploratory Data Analysis · Business Storytelling
 
 ## How to open
 
-1. Add or download `Tableau/Sales_Analysis.twbx` from the project asset package.
-2. Open Tableau Desktop or Tableau Public (desktop app).
-3. Open the downloaded `.twbx` file.
-4. If Tableau asks to refresh the data source, allow it to use the packaged `Data/Sales_Cleaned.xlsx` file.
-
-A browser-based interactive Tableau view has not been published yet. This project uses the actual Tableau workbook, not an HTML recreation.
+- Open `Tableau/Sales_Analysis_Packaged.twbx` in Tableau Desktop to explore the packaged Tableau workbook and its embedded cleaned data.
+- The original `Tableau_Project_Original.twb` is also included and has been preserved without changing its design.
+- Open `Live-Demo/Sales_Analysis_Live_Demo.html` in a modern web browser to explore the three interactive HTML dashboard views. An internet connection is needed to load Chart.js from its public CDN.
 
 Created by **Rihanah Ahmed**.
+
+---
+
+**Viewing options:** You can either download and open the Tableau workbook file (`.twbx`) in Tableau Desktop, or use the HTML live demo to explore the same sales dataset through three interactive dashboard views in your browser. The HTML demo is a companion option; it does not replace or modify the original Tableau workbook.
