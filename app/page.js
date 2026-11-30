@@ -47,16 +47,15 @@ const featuredProjects = [
   {
     id: "sales-analysis-tableau",
     slug: "sales-analysis-tableau",
-    title: "Sales Analysis — Tableau Dashboard",
+    title: "Sales Tableau Analysis",
     category: "Data Analytics",
     summary:
-      "Analyzing 4,976 sales orders across product categories, customer markets, and wholesale vs. retail activity using a Tableau workbook.",
+      "Sales analysis of 4,976 orders across product categories, customer markets, and wholesale vs. retail activity using Tableau.",
     tools: ["Tableau", "Excel", "Data Cleaning", "EDA", "Business Insights"],
     github_url:
       "https://github.com/riihanahhahmedd-oss/Rihanah-Ahmed-Portfolio/tree/main/projects/Sales-Analysis",
-    live_url:
-      "https://github.com/riihanahhahmedd-oss/Rihanah-Ahmed-Portfolio/blob/main/projects/Sales-Analysis/README.md",
-    live_label: "Project Details",
+    live_url: "/Sales_Analysis_Live_Demo.html",
+    live_label: "Live Demo",
     cover_image_url: null,
     status: "published",
     display_order: 3,
