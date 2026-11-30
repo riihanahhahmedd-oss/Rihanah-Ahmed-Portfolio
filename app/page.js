@@ -44,6 +44,23 @@ const featuredProjects = [
     status: "published",
     display_order: 2,
   },
+  {
+    id: "sales-analysis-tableau",
+    slug: "sales-analysis-tableau",
+    title: "Sales Analysis — Tableau Dashboard",
+    category: "Data Analytics",
+    summary:
+      "Analyzing 4,976 sales orders across product categories, customer markets, and wholesale vs. retail activity using a Tableau workbook.",
+    tools: ["Tableau", "Excel", "Data Cleaning", "EDA", "Business Insights"],
+    github_url:
+      "https://github.com/riihanahhahmedd-oss/Rihanah-Ahmed-Portfolio/tree/main/projects/Sales-Analysis",
+    live_url:
+      "https://github.com/riihanahhahmedd-oss/Rihanah-Ahmed-Portfolio/blob/main/projects/Sales-Analysis/README.md",
+    live_label: "Project Details",
+    cover_image_url: null,
+    status: "published",
+    display_order: 3,
+  },
 ];
 const CV_FILE = "/Rihanah_Ahmed_CV.pdf";
 
@@ -520,7 +537,7 @@ export default function Home() {
                         target="_blank"
                         rel="noreferrer"
                       >
-                        Live Demo ↗
+                        {project.live_label || "Live Demo"} ↗
                       </a>
                     )}
                   </div>
