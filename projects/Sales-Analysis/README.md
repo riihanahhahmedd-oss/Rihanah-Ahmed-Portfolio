@@ -1,6 +1,6 @@
-# Sales Analysis — Tableau & Interactive HTML Dashboard
+# Sales Tableau Analysis
 
-A sales analytics project using the supplied Excel dataset and the original Tableau workbook. The project includes the original Tableau file, a packaged Tableau workbook, raw and cleaned Excel data, and a companion HTML demo with three interactive dashboard views.
+A sales analytics project using the supplied Excel dataset and the original Tableau workbook. The project includes the original Tableau file, a packaged Tableau workbook, raw and cleaned Excel data, and a browser-based live demo with three dashboard views.
 
 ## Business questions
 
@@ -62,7 +62,7 @@ Sales-Analysis/
 └── README.md
 ```
 
-## HTML Live Demo dashboards
+## Live Demo dashboards
 
 The companion HTML demo contains three dashboard views:
 
@@ -78,12 +78,7 @@ Tableau · Microsoft Excel · HTML · JavaScript · Chart.js · Data Cleaning ·
 
 ## How to open
 
-- Open `Tableau/Sales_Analysis_Packaged.twbx` in Tableau Desktop to explore the packaged Tableau workbook and its embedded cleaned data.
-- The original `Tableau_Project_Original.twb` is also included and has been preserved without changing its design.
-- Open `Live-Demo/Sales_Analysis_Live_Demo.html` in a modern web browser to explore the three interactive HTML dashboard views. An internet connection is needed to load Chart.js from its public CDN.
+- Open the packaged Tableau workbook (`.twbx`) in Tableau Desktop to explore the original Tableau dashboards. The original `.twb` file is preserved separately.
+- [Open the three-dashboard Live Demo](https://rihanah-ahmed-portfolio.vercel.app/Sales_Analysis_Live_Demo.html) in your browser. An internet connection is needed to load Chart.js from its public CDN.
 
 Created by **Rihanah Ahmed**.
-
----
-
-**Viewing options:** You can either download and open the Tableau workbook file (`.twbx`) in Tableau Desktop, or use the HTML live demo to explore the same sales dataset through three interactive dashboard views in your browser. The HTML demo is a companion option; it does not replace or modify the original Tableau workbook.
