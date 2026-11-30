@@ -4,13 +4,9 @@ A collection of data analytics and business intelligence projects by Rihanah Ahm
 
 ## Featured projects
 
-- [Open the Global Job Market interactive live demo](https://data-analyst-portfolio-ecru-chi.vercel.app/job-market-analysis-live-demo.html) — three dashboards with shared interactive slicers and varied visualizations.
-
-- [Global Job Market & Salary Analysis](./projects/Job-Market-Analysis/README.md) — Power BI, SQL Server, data quality audit, salary and skills analysis.
-
-- [Sales Analysis — Tableau Dashboard](./projects/Sales-Analysis/README.md) — Tableau workbook, Excel data cleaning, and sales-order analysis.
-
-- [HR Analytics Executive Dashboard](https://github.com/riihanahhahmedd-oss/riihanahhahmedd-oss/tree/main/projects/HR-Analytics-Dashboard) — Excel and interactive workforce analytics dashboard.
+- [Global Job Market & Salary Analysis](./projects/Job-Market-Analysis/README.md) — SQL Server and Power BI analysis of salary benchmarks, job roles, seniority, skills, countries, and company trends.
+- [HR Analytics Executive Dashboard](./projects/HR-Analytics/README.md) — Excel-based workforce and compensation analysis for 1,000 employees, with a companion interactive dashboard featuring six connected filters.
+- [Sales Analysis — Tableau Dashboard](./projects/Sales-Analysis/README.md) — Tableau-based sales and order analysis, supported by Excel data cleaning, validation, and business findings. The project uses the original Tableau workbook format; a Tableau Public live-demo link will be added after publication.
 
 ## Portfolio website
 
