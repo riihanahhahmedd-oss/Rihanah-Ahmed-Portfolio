@@ -50,7 +50,7 @@ See [Data Quality Audit](./Data_Quality_Audit.md) for the detailed checks.
 
 ## Project files
 
-The packaged workbook is prepared as `Tableau/Sales_Analysis.twbx`, with its cleaned Excel source embedded in the package. The source and cleaned Excel files are organized under `Dataset/`.
+The packaged workbook and cleaned/raw Excel files have been prepared as a separate project handoff package. The GitHub copy currently contains the project documentation; the binary workbook and Excel assets still need to be added under `Tableau/` and `Dataset/`.
 
 ```text
 Sales-Analysis/
@@ -69,7 +69,7 @@ Tableau · Microsoft Excel · Data Cleaning · Exploratory Data Analysis · Busi
 
 ## How to open
 
-1. Download `Tableau/Sales_Analysis.twbx`.
+1. Add or download `Tableau/Sales_Analysis.twbx` from the project asset package.
 2. Open Tableau Desktop or Tableau Public (desktop app).
 3. Open the downloaded `.twbx` file.
 4. If Tableau asks to refresh the data source, allow it to use the packaged `Data/Sales_Cleaned.xlsx` file.
