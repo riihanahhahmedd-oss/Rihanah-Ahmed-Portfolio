@@ -79,6 +79,6 @@ Tableau · Microsoft Excel · HTML · JavaScript · Chart.js · Data Cleaning ·
 ## How to open
 
 - Open the packaged Tableau workbook (`.twbx`) in Tableau Desktop to explore the original Tableau dashboards. The original `.twb` file is preserved separately.
-- [Open the three-dashboard Live Demo](https://rihanah-ahmed-portfolio.vercel.app/Sales_Analysis_Live_Demo.html) in your browser. An internet connection is needed to load Chart.js from its public CDN.
+- [Open Interactive Dashboard](https://rihanah-ahmed-portfolio.vercel.app/Sales_Analysis_Live_Demo.html) in your browser. An internet connection is needed to load Chart.js from its public CDN.
 
 Created by **Rihanah Ahmed**.
