@@ -2,7 +2,7 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Data Analyst Portfolio",
+  title: "Rihanah Ahmed Portfolio",
   description: "My professional data analytics portfolio.",
 };
 
